@@ -1,0 +1,5 @@
+---
+deployment:
+  tasks:
+    - /bin/mkdir -p /home/descoapp/repositories/proveedorD/backend/tmp
+    - /bin/touch /home/descoapp/repositories/proveedorD/backend/tmp/restart.txt
