@@ -84,3 +84,42 @@
 [2026-09-25T01:43:01.250Z] ---- petición: /api/videos/v1/view | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 [2026-09-25T01:43:07.617Z] ---- petición: /api/carritos/ping | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36
 [2026-09-25T01:44:28.541Z] ---- petición: /api/clientes | UA: curl/8.15.0
+[2026-12-07T04:37:39.355Z] ---- petición: / | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.515Z] ---- petición: /css/style.css | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.520Z] ---- petición: /css/responsive.css | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.526Z] ---- petición: /corporate-showcase.css | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.542Z] ❌ (proveedor-solo) proveedor no encontrado: corporate-showcase.css
+[2026-12-07T04:37:39.549Z] ---- petición: /img/plataforma/TIENDATENDEROS2.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.551Z] ---- petición: /img/plataforma/newdescoappsinf.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.552Z] ---- petición: /corporate-showcase.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.553Z] ❌ (proveedor-solo) proveedor no encontrado: corporate-showcase.js
+[2026-12-07T04:37:39.561Z] ---- petición: /js/abrirWhatsApp.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.574Z] ---- petición: /js/remision.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.580Z] ---- petición: /js/main.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.583Z] ---- petición: /js/videos.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.584Z] ---- petición: /js/compartir.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.597Z] ---- petición: /js/rutasCompartidas.js | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.745Z] ---- petición: /data/proveedores.json | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.825Z] ---- petición: /data/videos.json | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.827Z] ---- petición: /data/ofertas.json | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.876Z] ---- petición: /img/p1/logo/autentica.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.879Z] ---- petición: /img/p2/logo/AREPAS.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.882Z] ---- petición: /img/p3/logo/DISTRIANDINA.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.891Z] ---- petición: /img/p4/logo/descosi.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.937Z] ---- petición: /images/descoapp_thumb.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.939Z] ---- petición: /img/logo.png | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.962Z] ---- petición: /videos/descoapp.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.964Z] ---- petición: /videos/autentica.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.993Z] ---- petición: /videos/autentica.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:39.996Z] ---- petición: /videos/descoapp.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.056Z] ---- petición: /img/carofer/produc/advilgripamax.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.058Z] ---- petición: /img/carofer/produc/alcoholmedi.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.060Z] ---- petición: /img/carofer/produc/ACEITEALMENDRAS.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.062Z] ---- petición: /img/carofer/produc/ACETAMINOFEN.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.063Z] ---- petición: /img/carofer/produc/apronax.jpg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.068Z] ---- petición: /img/carofer/produc/Advilmax.jpeg | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.137Z] ---- petición: /videos/autentica.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.144Z] ---- petición: /videos/autentica.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.154Z] ---- petición: /videos/descoapp.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.161Z] ---- petición: /videos/descoapp.mp4 | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+[2026-12-07T04:37:41.386Z] ---- petición: /api/videos/v1/view | UA: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
