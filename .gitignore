@@ -16,3 +16,9 @@ npm-debug.log
 .DS_Store
 Thumbs.db
 
+# Archivos de funcionamiento local y producción
+backend/og-meta-debug.log
+backend/data/videos.json
+backend/data/remisiones/
+backend/tmp/
+backend/node_modules/
